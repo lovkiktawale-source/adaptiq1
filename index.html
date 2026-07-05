@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AdaptIQ — Adaptive Learning Platform</title>
+  <meta name="description" content="AdaptIQ is an AI-powered adaptive learning platform for K-12 students using Deep Knowledge Tracing, contextual bandits, and multilingual content generation." />
+
+  <!-- Preconnect to external font provider -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Preload primary font -->
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" media="print" onload="this.media='all'" />
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" />
+  </noscript>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════
+       NAVIGATION
+  ══════════════════════════════════════════════════ -->
+  <nav class="navbar" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#" class="nav-logo" aria-label="AdaptIQ home">
+        <span class="logo-icon" aria-hidden="true">⬡</span>
+        <span class="logo-text">AdaptIQ</span>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="#architecture">Architecture</a></li>
+        <li><a href="#ai-pipeline">AI Pipeline</a></li>
+        <li><a href="#metrics">Pilot Metrics</a></li>
+        <li><a href="#quiz">Try Quiz</a></li>
+      </ul>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" aria-pressed="true">
+        <span class="toggle-icon" aria-hidden="true">◐</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════════
+       HERO
+  ══════════════════════════════════════════════════ -->
+  <header class="hero" id="hero">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-grid"></div>
+      <div class="hero-glow glow-1"></div>
+      <div class="hero-glow glow-2"></div>
+    </div>
+    <div class="container">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        AI-Powered K-12 Learning
+      </div>
+      <h1 class="hero-title">
+        Adaptive Learning<br />
+        <span class="gradient-text">Powered by AI</span>
+      </h1>
+      <p class="hero-subtitle">
+        AdaptIQ personalizes education at scale — combining Deep Knowledge Tracing, contextual bandits, and multilingual AI to meet every student exactly where they are.
+      </p>
+      <div class="hero-cta">
+        <a href="#quiz" class="btn btn-primary">Try the Quiz</a>
+        <a href="#architecture" class="btn btn-ghost">Explore Architecture</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-value">60%</span>
+          <span class="stat-label">DAU Target</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">18 min</span>
+          <span class="stat-label">Avg Session</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">+25%</span>
+          <span class="stat-label">Score Gain</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">2</span>
+          <span class="stat-label">Languages</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════════════════════════
+       ARCHITECTURE EXPLORER
+  ══════════════════════════════════════════════════ -->
+  <section class="section" id="architecture" aria-labelledby="arch-heading">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Technical Architecture</div>
+        <h2 class="section-title" id="arch-heading">System Architecture Explorer</h2>
+        <p class="section-subtitle">Explore the full stack powering AdaptIQ — from PWA shell to Kubernetes orchestration.</p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Architecture layers">
+        <button class="tab active" role="tab" aria-selected="true" aria-controls="tab-frontend" id="tab-btn-frontend">Frontend / PWA</button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="tab-api" id="tab-btn-api">Backend API</button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="tab-db" id="tab-btn-db">Database & Sync</button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="tab-ops" id="tab-btn-ops">Ops & Infra</button>
+      </div>
+
+      <div class="tab-panels">
+        <div class="tab-panel active" id="tab-frontend" role="tabpanel" aria-labelledby="tab-btn-frontend">
+          <div class="arch-cards">
+            <div class="arch-card">
+              <div class="arch-card-icon">📱</div>
+              <h3>React Native 0.73</h3>
+              <p>Cross-platform mobile UI with offline-first architecture. Shared component library across iOS and Android.</p>
+              <div class="tech-tags">
+                <span class="tech-tag">Expo</span>
+                <span class="tech-tag">React Navigation</span>
+                <span class="tech-tag">Reanimated</span>
+              </div>
+            </div>
+            <div class="arch-card">
+              <div class="arch-card-icon">⚡</div>
+              <h3>Service Workers</h3>
+              <p>Background sync and offline caching ensure learning continues without connectivity. Push notifications for study reminders.</p>
+              <div class="tech-tags">
+                <span class="tech-tag">Workbox</span>
+                <span class="tech-tag">IndexedDB</span>
+                <span class="tech-tag">Background Sync</span>
+              </div>
+            </div>
+            <div class="arch-card">
+              <div class="arch-card-icon">🎨</div>
+              <h3>Adaptive UI</h3>
+              <p>Dynamic theming, font scaling, and layout adaptation based on device capabilities and user preferences.</p>
+              <div class="tech-tags">
+                <span class="tech-tag">StyleSheet API</span>
+                <span class="tech-tag">Appearance</span>
+                <span class="tech-tag">AccessibilityInfo</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tab-api" role="tabpanel" aria-labelledby="tab-btn-api" hidden>
+          <div class="arch-cards">
+            <div class="arch-card">
+              <div class="arch-card-icon">🐍</div>
+              <h3>FastAPI Gateway</h3>
+              <p>Python 3.11 async API with automatic OpenAPI documentation. Handles 10k+ concurrent student sessions.</p>
+              <div class="tech-tags">
+                <span class="tech-tag">Python 3.11</span>
+                <span class="tech-tag">Uvicorn</span>
+                <span class="tech-tag">Pydantic v2</span>
+              </div>
+            </div>
+            <div class="arch-card">
+              <div class="arch-card-icon">🔌</div>
+              <h3>WebSocket Interface</h3>
+              <p>Real-time quiz sessions and DKT model updates streamed to the client without polling overhead.</p>
+              <div class="tech-tags">
+                <span class="tech-tag">WebSockets</span>
+                <span class="tech-tag">Redis Pub/Sub</span>
+                <span class="tech-tag">JWT Auth</span>
+              </div>
+            </div>
+            <div class="arch-card">
+              <div class="arch-card-icon">🤖</div>
+              <h3>AI Inference Layer</h3>
+              <p>Dedicated FastAPI routes for DKT, LinUCB, and mT5 inference with request batching and response caching.</p>
+              <div class="tech-tags">
+                <span class="tech-tag">PyTorch</span>
+                <span class="tech-tag">HuggingFace</span>
+                <span class="tech-tag">Celery</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tab-db" role="tabpanel" aria-labelledby="tab-btn-db" hidden>
+          <div class="arch-cards">
+            <div class="arch-card">
+              <div class="arch-card-icon">🗄️</div>
+              <h3>Postgres 15</h3>
+              <p>Primary relational store for student profiles, concept graphs, and interaction histories. Partitioned by tenant.</p>
+              <div class="tech-tags">
+                <span class="tech-tag">Postgres 15</span>
+                <span class="tech-tag">pgvector</span>
+                <span class="tech-tag">Row-Level Security</span>
+              </div>
+            </div>
+            <div class="arch-card">
+              <div class="arch-card-icon">⚡</div>
+              <h3>Redis Cache</h3>
+              <p>Sub-millisecond DKT state cache per student. Session data, leaderboard snapshots, and rate limiting.</p>
+              <div class="tech-tags">
+                <span class="tech-tag">Redis 7</span>
+                <span class="tech-tag">RedisJSON</span>
+                <span class="tech-tag">TTL Eviction</span>
+              </div>
+            </div>
+            <div class="arch-card">
+              <div class="arch-card-icon">📲</div>
+              <h3>SQLite On-Device</h3>
+              <p>Local SQLite via WorkManager for offline sessions. Last-write-wins conflict resolution on sync with Postgres.</p>
+              <div class="tech-tags">
+                <span class="tech-tag">SQLite</span>
+                <span class="tech-tag">WorkManager</span>
+                <span class="tech-tag">Conflict Resolution</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="tab-ops" role="tabpanel" aria-labelledby="tab-btn-ops" hidden>
+          <div class="arch-cards">
+            <div class="arch-card">
+              <div class="arch-card-icon">☸️</div>
+              <h3>Kubernetes</h3>
+              <p>EKS/GKE multi-cluster setup with horizontal pod autoscaling. Canary deployments and automatic rollback.</p>
+              <div class="tech-tags">
+                <span class="tech-tag">EKS / GKE</span>
+                <span class="tech-tag">Helm</span>
+                <span class="tech-tag">ArgoCD</span>
+              </div>
+            </div>
+            <div class="arch-card">
+              <div class="arch-card-icon">🔄</div>
+              <h3>CI/CD Pipeline</h3>
+              <p>GitHub Actions with automated testing, model validation, and staged rollout to production clusters.</p>
+              <div class="tech-tags">
+                <span class="tech-tag">GitHub Actions</span>
+                <span class="tech-tag">Docker</span>
+                <span class="tech-tag">Trivy Scan</span>
+              </div>
+            </div>
+            <div class="arch-card">
+              <div class="arch-card-icon">📊</div>
+              <h3>Observability</h3>
+              <p>Prometheus metrics, Grafana dashboards, and distributed tracing for AI inference latency monitoring.</p>
+              <div class="tech-tags">
+                <span class="tech-tag">Prometheus</span>
+                <span class="tech-tag">Grafana</span>
+                <span class="tech-tag">OpenTelemetry</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       AI PIPELINE
+  ══════════════════════════════════════════════════ -->
+  <section class="section section-alt" id="ai-pipeline" aria-labelledby="ai-heading">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">AI Modules</div>
+        <h2 class="section-title" id="ai-heading">Interactive AI Pipeline</h2>
+        <p class="section-subtitle">Three specialized AI models working in concert to personalize every learning moment.</p>
+      </div>
+
+      <div class="pipeline-modules">
+
+        <!-- Module 1: DKT -->
+        <div class="pipeline-module" id="module-dkt">
+          <div class="module-header">
+            <div class="module-number">01</div>
+            <div class="module-info">
+              <h3 class="module-title">Deep Knowledge Tracing (LSTM)</h3>
+              <p class="module-desc">Tracks mastery probability for every concept as the student answers questions.</p>
+            </div>
+          </div>
+          <div class="module-flow">
+            <div class="flow-step">
+              <div class="flow-step-icon">📥</div>
+              <div class="flow-step-label">Input Sequence</div>
+              <div class="flow-step-detail"><code>(concept_id, correct)</code> pairs</div>
+            </div>
+            <div class="flow-arrow" aria-hidden="true">→</div>
+            <div class="flow-step">
+              <div class="flow-step-icon">🧠</div>
+              <div class="flow-step-label">LSTM Hidden State</div>
+              <div class="flow-step-detail">Updates per interaction</div>
+            </div>
+            <div class="flow-arrow" aria-hidden="true">→</div>
+            <div class="flow-step">
+              <div class="flow-step-icon">📊</div>
+              <div class="flow-step-label">Mastery Vector</div>
+              <div class="flow-step-detail">P(mastery) per concept</div>
+            </div>
+          </div>
+          <div class="dkt-vector-display" id="dktVectorDisplay" aria-live="polite" aria-label="DKT interaction log">
+            <div class="vector-header">
+              <span class="vector-title">DKT Interaction Vector</span>
+              <span class="vector-badge">LIVE</span>
+            </div>
+            <div class="vector-log" id="vectorLog">
+              <span class="vector-placeholder">Answer a quiz question to see the DKT vector update...</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Module 2: LinUCB -->
+        <div class="pipeline-module" id="module-linucb">
+          <div class="module-header">
+            <div class="module-number">02</div>
+            <div class="module-info">
+              <h3 class="module-title">LinUCB Contextual Bandit</h3>
+              <p class="module-desc">Selects the optimal next topic using Upper Confidence Bound exploration.</p>
+            </div>
+          </div>
+          <div class="ucb-rules">
+            <div class="ucb-rule">
+              <div class="ucb-rule-icon check" aria-label="Rule active">✓</div>
+              <div class="ucb-rule-content">
+                <strong>Prerequisite Gate</strong>
+                <span>Skip topics where prerequisite mastery &lt; 60%</span>
+              </div>
+              <div class="ucb-rule-value">60%</div>
+            </div>
+            <div class="ucb-rule">
+              <div class="ucb-rule-icon target" aria-label="Rule active">◎</div>
+              <div class="ucb-rule-content">
+                <strong>Zone of Proximal Development</strong>
+                <span>Target concepts in the 40–70% mastery range</span>
+              </div>
+              <div class="ucb-rule-value">40–70%</div>
+            </div>
+            <div class="ucb-rule">
+              <div class="ucb-rule-icon cap" aria-label="Rule active">⊖</div>
+              <div class="ucb-rule-content">
+                <strong>Daily Recommendation Cap</strong>
+                <span>No more than 3 new topics recommended per day</span>
+              </div>
+              <div class="ucb-rule-value">3/day</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Module 3: mT5 -->
+        <div class="pipeline-module" id="module-mt5">
+          <div class="module-header">
+            <div class="module-number">03</div>
+            <div class="module-info">
+              <h3 class="module-title">mT5 Bilingual Content Generator</h3>
+              <p class="module-desc">Fine-tuned mT5 generates clean bilingual explanations and MCQs on demand.</p>
+            </div>
+          </div>
+          <div class="mt5-demo">
+            <div class="mt5-input">
+              <label class="mt5-label" for="mt5-concept">Concept</label>
+              <select id="mt5-concept" class="mt5-select" aria-describedby="mt5-output-desc">
+                <option value="fractions">Fractions — Adding unlike denominators</option>
+                <option value="photosynthesis">Photosynthesis — Light reactions</option>
+                <option value="mirror">Mirror Reflection — Plane mirrors</option>
+                <option value="algebra">Algebra — Linear equations</option>
+              </select>
+              <label class="mt5-label" for="mt5-lang">Output Language</label>
+              <select id="mt5-lang" class="mt5-select">
+                <option value="en">English</option>
+                <option value="hi">Hindi</option>
+              </select>
+              <button class="btn btn-primary btn-sm" id="mt5Generate">Generate Content</button>
+            </div>
+            <div class="mt5-output" id="mt5Output" aria-live="polite" id="mt5-output-desc">
+              <span class="output-placeholder">Select a concept and click Generate to see mT5 output...</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       PILOT METRICS DASHBOARD
+  ══════════════════════════════════════════════════ -->
+  <section class="section" id="metrics" aria-labelledby="metrics-heading">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Pilot Program</div>
+        <h2 class="section-title" id="metrics-heading">Success Metrics Tracker</h2>
+        <p class="section-subtitle">4-week pilot targets vs. expected baseline performance.</p>
+      </div>
+
+      <div class="metrics-toggle" role="group" aria-label="Data view">
+        <button class="metrics-btn active" id="btnTarget" aria-pressed="true">Target</button>
+        <button class="metrics-btn" id="btnBaseline" aria-pressed="false">Pilot Baseline</button>
+      </div>
+
+      <div class="metrics-grid" id="metricsGrid" aria-live="polite">
+        <div class="metric-card">
+          <div class="metric-icon" aria-hidden="true">👥</div>
+          <h3 class="metric-name">Daily Active Users</h3>
+          <div class="metric-ring-container">
+            <svg class="metric-ring" viewBox="0 0 100 100" aria-hidden="true">
+              <circle class="ring-bg" cx="50" cy="50" r="40" />
+              <circle class="ring-fill" cx="50" cy="50" r="40" stroke-dasharray="251" stroke-dashoffset="100" data-target="100" data-baseline="150" />
+            </svg>
+            <div class="metric-value-overlay">
+              <span class="metric-value" data-target="60%" data-baseline="35%">60%</span>
+            </div>
+          </div>
+          <p class="metric-desc" data-target="Target DAU rate" data-baseline="Estimated baseline">Target DAU rate</p>
+        </div>
+
+        <div class="metric-card">
+          <div class="metric-icon" aria-hidden="true">⏱️</div>
+          <h3 class="metric-name">Avg Session Length</h3>
+          <div class="metric-ring-container">
+            <svg class="metric-ring" viewBox="0 0 100 100" aria-hidden="true">
+              <circle class="ring-bg" cx="50" cy="50" r="40" />
+              <circle class="ring-fill" cx="50" cy="50" r="40" stroke-dasharray="251" stroke-dashoffset="51" data-target="51" data-baseline="176" />
+            </svg>
+            <div class="metric-value-overlay">
+              <span class="metric-value" data-target="18 min" data-baseline="8 min">18 min</span>
+            </div>
+          </div>
+          <p class="metric-desc" data-target="Per day target" data-baseline="Typical baseline">Per day target</p>
+        </div>
+
+        <div class="metric-card">
+          <div class="metric-icon" aria-hidden="true">📈</div>
+          <h3 class="metric-name">Score Improvement</h3>
+          <div class="metric-ring-container">
+            <svg class="metric-ring" viewBox="0 0 100 100" aria-hidden="true">
+              <circle class="ring-bg" cx="50" cy="50" r="40" />
+              <circle class="ring-fill" cx="50" cy="50" r="40" stroke-dasharray="251" stroke-dashoffset="188" data-target="188" data-baseline="239" />
+            </svg>
+            <div class="metric-value-overlay">
+              <span class="metric-value" data-target="+25%" data-baseline="+5%">+25%</span>
+            </div>
+          </div>
+          <p class="metric-desc" data-target="Pre/post score gain" data-baseline="Without intervention">Pre/post score gain</p>
+        </div>
+
+        <div class="metric-card">
+          <div class="metric-icon" aria-hidden="true">👩‍🏫</div>
+          <h3 class="metric-name">Teacher Adoption</h3>
+          <div class="metric-ring-container">
+            <svg class="metric-ring" viewBox="0 0 100 100" aria-hidden="true">
+              <circle class="ring-bg" cx="50" cy="50" r="40" />
+              <circle class="ring-fill" cx="50" cy="50" r="40" stroke-dasharray="251" stroke-dashoffset="50" data-target="50" data-baseline="201" />
+            </svg>
+            <div class="metric-value-overlay">
+              <span class="metric-value" data-target="80%" data-baseline="20%">80%</span>
+            </div>
+          </div>
+          <p class="metric-desc" data-target="Dashboard adoption" data-baseline="Cold start estimate">Dashboard adoption</p>
+        </div>
+
+        <div class="metric-card">
+          <div class="metric-icon" aria-hidden="true">🔁</div>
+          <h3 class="metric-name">Week 4 Retention</h3>
+          <div class="metric-ring-container">
+            <svg class="metric-ring" viewBox="0 0 100 100" aria-hidden="true">
+              <circle class="ring-bg" cx="50" cy="50" r="40" />
+              <circle class="ring-fill" cx="50" cy="50" r="40" stroke-dasharray="251" stroke-dashoffset="126" data-target="126" data-baseline="188" />
+            </svg>
+            <div class="metric-value-overlay">
+              <span class="metric-value" data-target="50%" data-baseline="25%">50%</span>
+            </div>
+          </div>
+          <p class="metric-desc" data-target="End-of-pilot retention" data-baseline="Industry average">End-of-pilot retention</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       ADAPTIVE QUIZ
+  ══════════════════════════════════════════════════ -->
+  <section class="section section-alt" id="quiz" aria-labelledby="quiz-heading">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Interactive Demo</div>
+        <h2 class="section-title" id="quiz-heading">Adaptive Quiz Engine</h2>
+        <p class="section-subtitle">Experience the NCERT concept-mapped quiz — each answer updates the DKT knowledge vector above.</p>
+      </div>
+
+      <div class="quiz-container" role="main" aria-label="Adaptive quiz">
+        <div class="quiz-meta">
+          <div class="quiz-concept" id="quizConceptLabel">
+            <span class="concept-tag" id="conceptTag">Loading...</span>
+          </div>
+          <div class="quiz-progress" aria-label="Quiz progress">
+            <span id="questionNum">1</span> / <span id="questionTotal">5</span>
+          </div>
+        </div>
+
+        <div class="quiz-card" id="quizCard">
+          <p class="quiz-question" id="quizQuestion">Loading question...</p>
+          <div class="quiz-options" id="quizOptions" role="list">
+            <!-- Injected by JS -->
+          </div>
+        </div>
+
+        <div class="quiz-feedback" id="quizFeedback" aria-live="assertive" hidden>
+          <div class="feedback-icon" id="feedbackIcon" aria-hidden="true"></div>
+          <div class="feedback-content">
+            <p class="feedback-result" id="feedbackResult"></p>
+            <p class="feedback-explanation" id="feedbackExplanation"></p>
+          </div>
+          <button class="btn btn-primary" id="nextQuestion">Next Question</button>
+        </div>
+
+        <div class="quiz-score" id="quizScore" hidden aria-live="polite">
+          <div class="score-circle" aria-hidden="true">
+            <span id="finalScore">0</span><span class="score-denom">/5</span>
+          </div>
+          <h3 class="score-title">Quiz Complete!</h3>
+          <p class="score-message" id="scoreMessage"></p>
+          <button class="btn btn-primary" id="restartQuiz">Try Again</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-brand">
+        <span class="logo-icon" aria-hidden="true">⬡</span>
+        <span class="logo-text">AdaptIQ</span>
+      </div>
+      <p class="footer-tagline">Personalized learning for every student, at scale.</p>
+      <p class="footer-copy">&copy; 2024 AdaptIQ. Built with LSTM, LinUCB, and mT5.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
